@@ -1,11 +1,10 @@
-#include <stdio.h>
-#include <stdlib.h>
+#include <io.h>
 
 int main(int argc, char **argv){
 	if(argc < 1){
-		puts("Usage: cls");
+		pstr("Usage: cls");
 		return 1;
 	}
-	system("clear");
+	pstr("\033[2J\033[h");
 	return 0;
 }
